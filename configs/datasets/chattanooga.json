@@ -1,0 +1,157 @@
+{
+  "dataset": "Chattanooga",
+  "directions": [
+    {
+      "id": "00I24E",
+      "road_direction": "I-24E",
+      "nodes": 7,
+      "windows": {
+        "train": 8971,
+        "validation": 1174,
+        "test": 1149
+      },
+      "accident_associated_windows": {
+        "train": 0,
+        "validation": 286,
+        "test": 261
+      },
+      "actual_frames": 19,
+      "temporal_graphs": 10,
+      "feature_order": [
+        "occupancy",
+        "speed",
+        "volume"
+      ],
+      "normalization": "per-road normal-training max-abs, refitted on expanded19 context; no clipping",
+      "interpolation": false,
+      "padding": false
+    },
+    {
+      "id": "00I24W",
+      "road_direction": "I-24W",
+      "nodes": 9,
+      "windows": {
+        "train": 5327,
+        "validation": 663,
+        "test": 641
+      },
+      "accident_associated_windows": {
+        "train": 0,
+        "validation": 140,
+        "test": 118
+      },
+      "actual_frames": 19,
+      "temporal_graphs": 10,
+      "feature_order": [
+        "occupancy",
+        "speed",
+        "volume"
+      ],
+      "normalization": "per-road normal-training max-abs, refitted on expanded19 context; no clipping",
+      "interpolation": false,
+      "padding": false
+    },
+    {
+      "id": "00I75N",
+      "road_direction": "I-75N",
+      "nodes": 6,
+      "windows": {
+        "train": 4887,
+        "validation": 575,
+        "test": 585
+      },
+      "accident_associated_windows": {
+        "train": 0,
+        "validation": 139,
+        "test": 119
+      },
+      "actual_frames": 19,
+      "temporal_graphs": 10,
+      "feature_order": [
+        "occupancy",
+        "speed",
+        "volume"
+      ],
+      "normalization": "per-road normal-training max-abs, refitted on expanded19 context; no clipping",
+      "interpolation": false,
+      "padding": false
+    },
+    {
+      "id": "00I75S",
+      "road_direction": "I-75S",
+      "nodes": 7,
+      "windows": {
+        "train": 3210,
+        "validation": 422,
+        "test": 425
+      },
+      "accident_associated_windows": {
+        "train": 0,
+        "validation": 144,
+        "test": 136
+      },
+      "actual_frames": 19,
+      "temporal_graphs": 10,
+      "feature_order": [
+        "occupancy",
+        "speed",
+        "volume"
+      ],
+      "normalization": "per-road normal-training max-abs, refitted on expanded19 context; no clipping",
+      "interpolation": false,
+      "padding": false
+    },
+    {
+      "id": "SR153N",
+      "road_direction": "SR153N",
+      "nodes": 4,
+      "windows": {
+        "train": 8734,
+        "validation": 1123,
+        "test": 1118
+      },
+      "accident_associated_windows": {
+        "train": 0,
+        "validation": 230,
+        "test": 231
+      },
+      "actual_frames": 19,
+      "temporal_graphs": 10,
+      "feature_order": [
+        "occupancy",
+        "speed",
+        "volume"
+      ],
+      "normalization": "per-road normal-training max-abs, refitted on expanded19 context; no clipping",
+      "interpolation": false,
+      "padding": false
+    },
+    {
+      "id": "SR153S",
+      "road_direction": "SR153S",
+      "nodes": 6,
+      "windows": {
+        "train": 5561,
+        "validation": 684,
+        "test": 713
+      },
+      "accident_associated_windows": {
+        "train": 0,
+        "validation": 124,
+        "test": 132
+      },
+      "actual_frames": 19,
+      "temporal_graphs": 10,
+      "feature_order": [
+        "occupancy",
+        "speed",
+        "volume"
+      ],
+      "normalization": "per-road normal-training max-abs, refitted on expanded19 context; no clipping",
+      "interpolation": false,
+      "padding": false
+    }
+  ],
+  "window_metrics": "Macro average across all six directions.",
+  "event_metrics": "Pool eligible test crashes across directions before calculating event recall and mean delay."
+}

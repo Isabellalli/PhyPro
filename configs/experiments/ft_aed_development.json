@@ -1,0 +1,11 @@
+{
+  "dataset": "FT-AED",
+  "training_day": 3,
+  "validation_day": 4,
+  "normal_traffic_only": true,
+  "normal_window_filter": "legacy_label_anomalies_then_hide_anomalies",
+  "max_epochs": 30,
+  "patience": 5,
+  "selection": "minimum_validation_reconstruction_mse",
+  "formal_training": "Every final split is trained from a fresh initialization. Tuning weights are not reused."
+}

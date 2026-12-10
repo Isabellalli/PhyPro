@@ -1,0 +1,98 @@
+{
+  "dataset": "FT-AED",
+  "records_per_day": 960,
+  "morning_observation_limit": 1440,
+  "window_frames": 19,
+  "train_validation_windows": "Continuous 19-frame windows with all nodes normal.",
+  "test_windows": "Continuous 19-frame windows with anomaly labels retained.",
+  "groups": [
+    {
+      "group": "group1",
+      "validation_days": [
+        10,
+        11
+      ],
+      "test_days": [
+        15,
+        16
+      ],
+      "training_excluded_days": [
+        25
+      ],
+      "always_excluded_days": [
+        17
+      ],
+      "threshold_rule": "validation_f1"
+    },
+    {
+      "group": "group2",
+      "validation_days": [
+        5,
+        8
+      ],
+      "test_days": [
+        1,
+        2
+      ],
+      "training_excluded_days": [
+        25
+      ],
+      "always_excluded_days": [
+        17
+      ],
+      "threshold_rule": "validation_f1"
+    },
+    {
+      "group": "group3",
+      "validation_days": [
+        18,
+        19
+      ],
+      "test_days": [
+        5,
+        8
+      ],
+      "training_excluded_days": [
+        25
+      ],
+      "always_excluded_days": [
+        17
+      ],
+      "threshold_rule": "validation_f1"
+    },
+    {
+      "group": "group4",
+      "validation_days": [
+        24,
+        26
+      ],
+      "test_days": [
+        11,
+        12
+      ],
+      "training_excluded_days": [
+        25
+      ],
+      "always_excluded_days": [
+        17
+      ],
+      "threshold_rule": "validation_f1"
+    },
+    {
+      "group": "group5",
+      "validation_days": [
+        16,
+        25
+      ],
+      "test_days": [
+        10,
+        15
+      ],
+      "training_excluded_days": [],
+      "always_excluded_days": [
+        17
+      ],
+      "threshold_rule": "validation_f1"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "phypro": {
+    "depth": 1,
+    "dropout": 0.1,
+    "gat_heads": 4,
+    "hidden_dim": 32,
+    "history_k": 10,
+    "kernel_size": 3,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "catch": {
+    "dropout": 0.1,
+    "hidden_dim": 128,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "fits": {
+    "dropout": 0.1,
+    "fits_cutoff": 5,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "frets": {
+    "dropout": 0.1,
+    "hidden_dim": 32,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "gat": {
+    "depth": 1,
+    "dropout": 0.1,
+    "gat_heads": 4,
+    "hidden_dim": 64,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "gat-lstm": {
+    "depth": 1,
+    "dropout": 0.1,
+    "gat_heads": 4,
+    "hidden_dim": 32,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "gcn": {
+    "depth": 1,
+    "dropout": 0.1,
+    "hidden_dim": 32,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "gcn-lstm": {
+    "depth": 1,
+    "dropout": 0.1,
+    "hidden_dim": 128,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "gcn-tcn": {
+    "depth": 1,
+    "dropout": 0.1,
+    "hidden_dim": 128,
+    "history_k": 10,
+    "kernel_size": 3,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "kmeans": {
+    "dropout": 0.1,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "knn": {
+    "dropout": 0.1,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "lstm": {
+    "depth": 2,
+    "dropout": 0.1,
+    "hidden_dim": 64,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "mlp": {
+    "dropout": 0.1,
+    "hidden_dim": 128,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "mtadgat": {
+    "dropout": 0.1,
+    "hidden_dim": 64,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "omnianomaly": {
+    "dropout": 0.1,
+    "hidden_dim": 32,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "pca": {
+    "dropout": 0.1,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "sarad": {
+    "depth": 1,
+    "dropout": 0.1,
+    "gat_heads": 2,
+    "hidden_dim": 32,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "stg-rgcn": {
+    "depth": 1,
+    "dropout": 0.1,
+    "hidden_dim": 32,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "stggat": {
+    "depth": 1,
+    "dropout": 0.1,
+    "gat_heads": 2,
+    "hidden_dim": 32,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "tcn": {
+    "depth": 1,
+    "dropout": 0.1,
+    "hidden_dim": 128,
+    "history_k": 10,
+    "kernel_size": 3,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "transformer": {
+    "depth": 1,
+    "dropout": 0.1,
+    "hidden_dim": 32,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "num_heads": 1,
+    "timesteps": 10
+  },
+  "tucker": {
+    "dropout": 0.1,
+    "history_k": 10,
+    "learning_rate": 0.001,
+    "timesteps": 10
+  },
+  "all-normal": {},
+  "all-anomaly": {}
+}
