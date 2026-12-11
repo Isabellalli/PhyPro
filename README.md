@@ -35,6 +35,21 @@ python main.py --dataset chattanooga --model phypro --device cuda:0
 python main.py --dataset ft_aed --model pca
 ```
 
+## Dataset Preparation
+
+For convenient reproduction of the experimental results, the datasets used in our experiments are available at:
+
+**Dataset Download: [Google Drive archive](https://drive.google.com/file/d/17dV99aXXpK0j0WsKdNs4Kc7znmkeve27/view?usp=sharing)**
+
+Download and extract the archive into the project root directory, preserving the original directory structure.
+
+The original datasets are available at:
+
+- FT-AED: [freeway-anomaly-data](https://github.com/acoursey3/freeway-anomaly-data)
+- Chattanooga: [Zenodo record 7964288](https://zenodo.org/records/7964288)
+
+All datasets remain subject to their original licenses. Please cite the corresponding original publications when using these datasets.
+
 ## Full benchmarks
 
 Run all 24 models on the five FT-AED date splits or the six Chattanooga road
