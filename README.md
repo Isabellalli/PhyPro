@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="assets/phypro-banner.jpg" width="900" alt="A pastel road with cars, traffic sensors, and a pink ribbon">
+</p>
+
+<p align="center">
+  <img src="assets/phypro-icon.svg" width="112" alt="PhyPro icon showing a traffic network, a physics curve, and prototype centers">
+</p>
+
 # PhyPro
 
 **Physics-aware Prototypical Learning for Network-level Traffic Anomaly Detection**
@@ -6,11 +14,13 @@ Ruoheng Li, Xinyu Chen, Mei Miao, Xi Zhu, and Xianbin Cao
 
 **Paper status:** Currently under review.
 
-This repository contains the official implementation of PhyPro, a physics-aware prototypical learning framework for network-level traffic anomaly detection. The source code, experimental configurations, and reproduction instructions are provided to facilitate verification and reproducibility of the reported experimental results.
+This repository contains the official implementation of PhyPro, a physics-aware prototypical learning framework for network-level traffic anomaly detection. It combines traffic-domain consistency with prototype-based representation learning so that anomaly scores reflect both how a traffic pattern differs from learned normal representations and how well its speed, occupancy, and volume relationships follow the learned physical dynamics.
+
+The released code supports network-level spatiotemporal modeling, prototype-conditioned physics residuals, hybrid anomaly scoring, and comparison with 23 baseline models. Experimental configurations, dataset preparation instructions, evaluation protocols, and command-line entry points are included to support transparent verification and reproducibility of the reported results.
 
 ## Overview
 
-PhyPro and 23 baseline models are evaluated on road sensor data from the FT-AED and Chattanooga datasets.
+PhyPro is evaluated on road sensor data from the FT-AED and Chattanooga datasets. The implementation prepares temporal windows over sensor networks, learns compact prototype representations from normal traffic behavior, and combines reconstruction and physics-based residuals for anomaly detection. The accompanying benchmark pipeline uses fixed dataset splits and shared evaluation entry points so that model comparisons can be reproduced consistently.
 
 ## Installation
 
