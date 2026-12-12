@@ -30,7 +30,9 @@ For convenient reproduction of the experimental results, the datasets used in ou
 
 **Dataset Download: [Google Drive archive](https://drive.google.com/file/d/17dV99aXXpK0j0WsKdNs4Kc7znmkeve27/view?usp=sharing)**
 
-Download and extract the archive into the project root directory, preserving the original directory structure. During peer review, the archive is password-protected. The password is not included in this repository.
+<sub>During peer review, the dataset is not publicly available. Please contact <a href="mailto:ruohengli@buaa.edu.cn">ruohengli@buaa.edu.cn</a> to request the archive password.</sub>
+
+Download and extract the archive into the project root directory, preserving the original directory structure.
 
 | Dataset | Local data | Default split |
 | --- | --- | --- |
